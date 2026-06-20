@@ -1,6 +1,6 @@
 Welcome to the TokenLook wiki! 
 
-Main repo: [https://github.com/vrikodar/TokenLook](https://github.com/vrikodar/TokenLook)
+**Main repo**: [https://github.com/vrikodar/TokenLook](https://github.com/vrikodar/TokenLook)
 
 <p align="center">
   <img width=650 src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/snakelook.png" alt="Image Description">
