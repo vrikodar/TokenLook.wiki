@@ -6,12 +6,11 @@ The toolkit comes in a command line interface as well as a GUI interface. The GU
 
 ## Various Directories inside the main repository and what each means?
 
-### TokenExtract
+### Directory - TokenExtract
 Contains POC scripts and details around extracting the tokens from Outlook app process memory.
 
-## TokenSRV
+## Directory - TokenSRV
 Contains POC scripts and details around building a robust infrastructure around ex-filtration of the tokens extracted from the Outlook process memory
 
-## TokenUse
+## Directory - TokenUse
 Contains POC scripts and details around using the extracted tokens to perform mail related actions such as extracting emails, sending emails, deleting emails, downloading attachments etc.
-
