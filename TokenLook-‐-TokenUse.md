@@ -96,6 +96,18 @@ This directory inside the main repository contains source code files and configu
 
 
 ## `Send Email with attachment` - Menu option2
+
+* This menu option lets the tool operator send an email with attachment.
+* Selecting this option prompts the operator to enter relevant details such as the target email, attachment path etc.
+* Below is an example run using this option.
+* The tool give the operator an option to choose a different file name than the original filename for the attachment.  
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send-mail-attach1.png" alt="Send-Email attach 1">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send-mail-attach2.png" alt="Send-Email attach 2">
+</p>
+
+
 ## `Reply to a message (standard single reply)` - Menu option3
 ## `Reply all to a message (reply all (same as mail app))` - Menu option4
 ## `Create a draft message without attachment (saved to the Drafts folder)` - Menu option5
