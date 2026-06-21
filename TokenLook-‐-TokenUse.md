@@ -39,6 +39,7 @@ This directory inside the main repository contains source code files and configu
 * For each JWT user context, the tool will extract the maximum number of emails specified by the `mail_numb` in the config file and then run the `Send-Email` --> `Key-Search` menus. 
 * If there are multiple JWT user contexts the flow is repeated for each user context.
     * In a future update, we will add initial check, which will loop through all JWT tokens present in the list, provide user with option to select the user context to use and then it will run the remaining flow including `Send-Email` and `Key-Search` menu against that particular user context.
+* For all the extracted email a local JSON copy is made, prefixed the message ID of the mail, if the email content type is HTML, the tool also saves the email as HTML file, for conveniently viewing it in browser.
 * Below is an image showcasing the tool run with a single JWT user context present in the `current_jwt` list and proxy config specified as `http://127.0.0.1:8080`
 
 <p align="center">
