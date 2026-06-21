@@ -8,6 +8,7 @@ This directory inside the main repository contains source code files and configu
 
 ## The `app.py` file
 
-## The `tokenlook_config.json` file
+## The `tokenlook_config.json` configuration file
+
 
  
