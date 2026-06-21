@@ -41,16 +41,17 @@ This directory inside the main repository contains source code files and configu
 ## `Reply to a message (standard single reply)` - Menu option3
 ## `Reply all to a message (reply all (same as mail app))` - Menu option4
 ## `Create a draft message without attachment (saved to the Drafts folder)` - Menu option5
-## `Send Email without attachment` - Menu option6
-## `Send Email without attachment` - Menu option7
-## `Send Email without attachment` - Menu option8
-## `Send Email without attachment` - Menu option9
-## `Send Email without attachment` - Menu option10
-## `Send Email without attachment` - Menu option11
-## `Send Email without attachment` - Menu option12
-## `Send Email without attachment` - Menu option13
-## `Send Email without attachment` - Menu option14
-## `Send Email without attachment` - Menu option15
-## `Send Email without attachment` - Menu option16
+## `Send a draft message` - Menu option6
+## `Delete mail messages (Permanently Deleted)` - Menu option7
+## `Get current auto reply settings (view current auto reply settings)` - Menu option8
+## `Schedule auto reply [e.g OOO]` - Menu option9
+## `Get email attachment(s)` - Menu option10
+## `Delete email attachment(s) (Permanently Deleted)` - Menu option11
+## `Get folder collection (Get Info on all the Folders in mail client)` - Menu option12
+## `Create new folder` - Menu option13
+## `Update folder` - Menu option14
+## `Delete folder` - Menu option15
+## `Move or Copy folder` - Menu option16
+
 
  
