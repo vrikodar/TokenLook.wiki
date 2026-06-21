@@ -24,3 +24,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/program_exe_noexfil.png" alt="Image Description">
 </p>
+
+## RubberDucky for Outlook memory dump exfiltration (`Physical access to device`)
