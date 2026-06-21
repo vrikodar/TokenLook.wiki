@@ -35,7 +35,12 @@ This directory inside the main repository contains source code files and configu
 
 
 ## Example execution
-*
+* When the tool is run for the first time, it will start with each JWT token present in the `current_jwt` list in the config file.
+* For each JWT user context, the tool will extract the maximum number of emails specified by the `mail_numb` in the config file and then run the `Send-Email` --> `Key-Search` menus. 
+* If there are multiple JWT user contexts the flow is repeated for each user context.
+    * In a future update, we will add initial check, which will loop through all JWT tokens present in the list, provide user with option to select the user context to use and then it will run the remaining flow including `Send-Email` and `Key-Search` menu against that particular user context.
+* Below is a test run of tool
+
 
 # The Send-Email menu
 
