@@ -23,7 +23,15 @@ This directory inside the main repository contains source code files and configu
 }
 ```
 
+* `current_jwt` : specify single or multiple JWT token values, the token values could be for different user accounts
+* `data_dir`: specify the directory path to which the tool will save emails extracted in JSON format, as well as attachments extracted on demand
+* `proxy`: specify the proxy to tunnel traffic through, leave empty to avoid using any proxy. Useful for debugging traffic, by using proxies such as BurpSuite
+* `mail_num`: specify the maximum number of emails to extract, minimum value requirement is 10. Note that the tool extracts the emails universally, without specifying any specific folder such as Inbox or DRAFT. The maximum number specified here will be extracted globally, combined from all folders.
+* `keyword_search`: specify a list of words to search inside the extracted emails, useful for scenarios such as looking for clear text credentials inside email content
+
+
 ## Example execution
+*
 
 # The Send-Email menu
 
