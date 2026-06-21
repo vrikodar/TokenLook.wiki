@@ -78,19 +78,20 @@ This directory inside the main repository contains source code files and configu
 </p>
 
 * The user is asked to input following:
-    1. The subject of the email to send
-    2. The content type to send
-    3. The content body to send (depending on the content type)
-    4. The recipient email
-    5. Choose, whether to save the email in JWT context user's sent mailbox or not.
+    1.) The subject of the email to send
+    2.) The content type to send
+    3.) The content body to send (depending on the content type)
+    4.) The recipient email
+    5.) Choose, whether to save the email in JWT context user's sent mailbox or not (`True/False`), note that choosing False, will result in email not showing anywhere in the JWT user context (**The sent email will basically be invisible to the JWT context user in their outlook app**).
 
 * For the 2nd option `Content Type` the tool operator can either select `Text` or `HTML`
 * Selecting `Text`, prompts the tool operator to type in the email, only when the operator enters `end-of-body` and presses enter, the content body is considered finished.
 * Selecting `HTML` prompts the operator to type in the PATH of the HTML file to be sent as email content, good for internal phishing emails and scenarios such as, trying to make your emails look like legitimate document shares on "SharePoint" 
 * The images below show, the tool operator selecting content type as `HTML` and HTML email content based email delivered to a test mailbox
-
-
- 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send_mail_menu_opt1_html.png" alt="Send-Email opt1 HTML">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send_mail_menu_opt1_html2.png" alt="Send-Email opt1 HTML recv">
+</p>
 
 
 ## `Send Email with attachment` - Menu option2
