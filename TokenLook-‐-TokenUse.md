@@ -26,6 +26,26 @@ This directory inside the main repository contains source code files and configu
 ## Example execution
 
 # The Send-Email menu
+* Once the tool is finished extracting number of emails specified in the config file for all the JWT user contexts
+* It will automatically run the `Send-Email` menu
+* The `Send-Email` menu is what allows the user to perform various mail related action
+* Currently the menu has `18` options out of which 16 are mail related activities
 
+## `Send Email without attachment` - Menu option1
+## `Send Email with attachment` - Menu option2
+## `Reply to a message (standard single reply)` - Menu option3
+## `Reply all to a message (reply all (same as mail app))` - Menu option4
+## `t` - Menu option5
+## `Send Email without attachment` - Menu option6
+## `Send Email without attachment` - Menu option7
+## `Send Email without attachment` - Menu option8
+## `Send Email without attachment` - Menu option9
+## `Send Email without attachment` - Menu option10
+## `Send Email without attachment` - Menu option11
+## `Send Email without attachment` - Menu option12
+## `Send Email without attachment` - Menu option13
+## `Send Email without attachment` - Menu option14
+## `Send Email without attachment` - Menu option15
+## `Send Email without attachment` - Menu option16
 
  
