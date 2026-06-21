@@ -88,6 +88,7 @@ This directory inside the main repository contains source code files and configu
 * Selecting `Text`, prompts the tool operator to type in the email, only when the operator enters `end-of-body` and presses enter, the content body is considered finished.
 * Selecting `HTML` prompts the operator to type in the PATH of the HTML file to be sent as email content, good for internal phishing emails and scenarios such as, trying to make your emails look like legitimate document shares on "SharePoint" 
 * The images below show, the tool operator selecting content type as `HTML` and HTML email content based email delivered to a test mailbox
+* Note that the `test.html` file was in the same directory, hence only the file name is specified
 <p align="center">
   <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send_mail_menu_opt1_html.png" alt="Send-Email opt1 HTML">
   <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send_mail_menu_opt1_html2.png" alt="Send-Email opt1 HTML recv">
