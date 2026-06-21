@@ -63,7 +63,7 @@ This directory inside the main repository contains source code files and configu
   <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send_mail_menu.png" alt="Send-Email Menu">
 </p>
 
-* Once the tool is finished extracting number of emails specified in the config file for all the JWT user contexts
+* Once the tool is finished extracting the maximum number of emails specified in the config file for all the JWT user contexts
 * It will automatically run the `Send-Email` menu
 * The `Send-Email` menu is what allows the user to perform various mail related action
 * Currently the menu has `18` options out of which 16 are mail related activities
