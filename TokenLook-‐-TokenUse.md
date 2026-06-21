@@ -12,6 +12,7 @@ This directory inside the main repository contains source code files and configu
 * This file has reusable classes and functions, they will also be used in the `app.py`, which is the WebUI version of the tool
 
 ## The `app.py` file
+* WebUI implementation of the TokenLook tool
 
 ## The `tokenlook_config.json` configuration file
 
