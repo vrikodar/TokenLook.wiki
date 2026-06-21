@@ -7,6 +7,9 @@ This directory inside the main repository contains source code files and configu
 * The file is intended for the command line interface of the tool, and currently takes no command line arguments
 
 ## The `tokenlook.py` file
+* Source code implementing most API methods of the Outlook REST API.
+* Also implements other misc functions used in the `main.py` file
+* This file has reusable classes and functions, they will also be used in the `app.py`, which is the WebUI version of the tool
 
 ## The `app.py` file
 
