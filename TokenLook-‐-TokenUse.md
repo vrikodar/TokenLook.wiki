@@ -109,6 +109,15 @@ This directory inside the main repository contains source code files and configu
 
 
 ## `Reply to a message (standard single reply)` - Menu option3
+* Selecting this menu option allows the operator to reply to a message.
+* This is a standard single reply, similar to the "reply" option in standard Outlook app (Replies only to the From addresses in the email chain).
+* To reply to an email message the operator will have to input the message ID of the mail message.
+* The message ID can be found from the email JSON (value "Id") files saved on the disk.
+* Below is an example run for replying to an email
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/email_reply1.png" alt="Reply single">
+</p>
+
 
 ## `Reply all to a message (reply all (same as mail app))` - Menu option4
 
