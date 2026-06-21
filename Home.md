@@ -1,5 +1,7 @@
 Welcome to the TokenLook wiki! 
 
+**Note that some images in the documentation might be redacted**
+
 **Main repo**: [https://github.com/vrikodar/TokenLook](https://github.com/vrikodar/TokenLook)
 
 <p align="center">
