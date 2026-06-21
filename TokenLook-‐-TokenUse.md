@@ -40,9 +40,20 @@ This directory inside the main repository contains source code files and configu
 * If there are multiple JWT user contexts the flow is repeated for each user context.
     * In a future update, we will add initial check, which will loop through all JWT tokens present in the list, provide user with option to select the user context to use and then it will run the remaining flow including `Send-Email` and `Key-Search` menu against that particular user context.
 * Below is an image showcasing the tool run with a single JWT user context present in the `current_jwt` list and proxy config specified as `http://127.0.0.1:8080`
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/example_exec1.png" alt="Example execution 1">
 </p>
+
+* The image below showcases the scenario when the maximum number of emails have been extracted, the user is asked if the user wants to execute the `Send-Email` menu.
+    * Selecting `Y/y` will open the `Send-Email` menu under the current JWT user context
+    * Selecting `N/n` will automatically move to next JWT user context (`if available`) and start the specified maximum number of email extraction, and prompt for the `Send-Email` menu. This cycle continues for all the JWT contexts 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/example_exec2.png" alt="Example exec 2">
+</p>
+
+
 
 
 # The Send-Email menu
