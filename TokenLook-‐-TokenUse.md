@@ -35,7 +35,7 @@ This directory inside the main repository contains source code files and configu
 ## `Send Email with attachment` - Menu option2
 ## `Reply to a message (standard single reply)` - Menu option3
 ## `Reply all to a message (reply all (same as mail app))` - Menu option4
-## `t` - Menu option5
+## `Create a draft message without attachment (saved to the Drafts folder)` - Menu option5
 ## `Send Email without attachment` - Menu option6
 ## `Send Email without attachment` - Menu option7
 ## `Send Email without attachment` - Menu option8
