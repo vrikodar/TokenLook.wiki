@@ -69,6 +69,30 @@ This directory inside the main repository contains source code files and configu
 * Currently the menu has `18` options out of which 16 are mail related activities
 
 ## `Send Email without attachment` - Menu option1
+
+* This menu option lets the user send an email without attachment.
+* **currently this option, only supports specifying one recipient at a time, in future we will update this feature to take a list of recipients or multiple recipients**
+* When this menu option is selected by the user, It prompts the user to answer some questions, as shown in the image below
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/send_mail_menu_opt1.png" alt="Send-Email Menu Opt1">
+</p>
+
+* The user is asked to input following:
+    1. The subject of the email to send
+    2. The content type to send
+    3. The content body to send (depending on the content type)
+    4. The recipient email
+    5. Choose, whether to save the email in JWT context user's sent mailbox or not.
+
+* For the 2nd option `Content Type` the tool operator can either select `Text` or `HTML`
+* Selecting `Text`, prompts the tool operator to type in the email, only when the operator enters `end-of-body` and presses enter, the content body is considered finished.
+* Selecting `HTML` prompts the operator to type in the PATH of the HTML file to be sent as email content, good for internal phishing emails and scenarios such as, trying to make your emails look like legitimate document shares on "SharePoint" 
+* The images below show, the tool operator selecting content type as `HTML` and HTML email content based email delivered to a test mailbox
+
+
+ 
+
+
 ## `Send Email with attachment` - Menu option2
 ## `Reply to a message (standard single reply)` - Menu option3
 ## `Reply all to a message (reply all (same as mail app))` - Menu option4
