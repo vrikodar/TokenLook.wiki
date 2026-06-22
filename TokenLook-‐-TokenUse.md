@@ -151,9 +151,14 @@ This directory inside the main repository contains source code files and configu
 
 ## `Delete mail messages (Permanently Deleted)` - Menu option7
 * This option allows the operator to delete mail messages from the JWT users global Mail-box
-* Once selected, the tool will prompt the operator to input single or multiple message IDs separated by space.
+* Once selected, the tool will prompt the operator to input single or multiple message IDs separated by a comma ",".
 * The respective message or messages are deleted one by one.
 * Note that these messages are permanently deleted and will no longer be present in the JWT context user's Mail-box.
+* Below is an example run of deleting two emails at once.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/delete_mail_messages.png" alt="delete messages">
+</p>
 
 
 ## `Get current auto reply settings (view current auto reply settings)` - Menu option8
