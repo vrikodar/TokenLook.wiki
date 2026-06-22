@@ -201,6 +201,14 @@ This directory inside the main repository contains source code files and configu
  
 
 ## `Delete email attachment(s) (Permanently Deleted)` - Menu option11
+* This option allows the operator to delete attachments from mail messages
+* Note that this can delete attachments from any type of message (that is sent or DRAFTS etc.), however the attachments are deleted from the current JWT user's context. For example, for a sent message the deleted attachment will be gone from the current JWT user's Mailbox, but the attachment will still be available in the mailbox of receiving user.
+* For the current JWT user context deleted attachments are permanently deleted, and can't be recovered.
+* Below is an example run of deleting a PDF attachment from an email.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/delete_attachment.png" alt="auto reply">
+</p>
 
 
 ## `Get folder collection (Get Info on all the Folders in mail client)` - Menu option12
