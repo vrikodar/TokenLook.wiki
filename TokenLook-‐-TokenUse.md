@@ -162,10 +162,27 @@ This directory inside the main repository contains source code files and configu
 
 
 ## `Get current auto reply settings (view current auto reply settings)` - Menu option8
+* Selecting this menu option will display the current auto reply settings configured for the JWT user context.
+* Below is an example run, displaying the scheduled auto reply setting for the current JWT user context
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/auto_reply_settings_display.png" alt="auto reply">
+</p>
+
 
 
 ## `Schedule auto reply [e.g OOO]` - Menu option9
+* The operator can also change the existing auto reply settings or enable new auto reply.
+* Currently the tool only supports creating a scheduled auto reply.
+   * In future release, the option to configure a permanent auto reply will be configured.
+* When this menu option is selected, the tool prompts the operator to input start, end data as well as the message to send in auto reply.
+* The start and end timestamps follow a specific format `YYYY-MM-DD-HH(hours in 24hr format)-MM(Minutes)`, it is recommended that the operator enter time according to the UTC converted hours equivalent to the desired timestamp specific to the timezone of choosing.
+* Below is an example run of updating the auto reply settings, the update is also showcased in the teams account of the JWT user context.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/update_autoreply.png" alt="auto reply">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/autoreply_in_teams.png" alt="auto reply">
+</p>
 
 ## `Get email attachment(s)` - Menu option10
 
