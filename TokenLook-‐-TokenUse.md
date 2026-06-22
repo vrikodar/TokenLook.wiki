@@ -120,20 +120,53 @@ This directory inside the main repository contains source code files and configu
 
 
 ## `Reply all to a message (reply all (same as mail app))` - Menu option4
+* Similar to the "reply all" in outlook app, the operator can also do a "reply all".
+* This menu option also requires the operator to input the message ID value 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/email_reply_all.png" alt="Reply all">
+</p>
 
 ## `Create a draft message without attachment (saved to the Drafts folder)` - Menu option5
+* This menu option allows the operator to create a DRAFT message in the JWT user's default DRAFT folder
+* Note that this option doesn't allow adding attachments.
+* Below is an example run of creating a DRAFT message
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/draft_message_create.png" alt="DRAFT create">
+</p>
+
+
 
 ## `Send a draft message` - Menu option6
+* This menu option allows sending the mail messages which are currently in DRAFT
+* The operator is required to input the message ID of the email currently in DRAFT state.
+* Note that if you created the DRAFT in first place, the tool does print the ID of the created draft on screen. 
+* The ID can also be found from the JSON file after running the extraction again, which will cause the DRAFT message to also be pulled and saved to disk
+* Below is an example run of sending a DRAFT message
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/draft_message_sent.png" alt="DRAFT sent">
+</p>
+
 
 ## `Delete mail messages (Permanently Deleted)` - Menu option7
+* This option allows the operator to delete mail messages from the JWT users global Mail-box
+* Once selected, the tool will prompt the operator to input single or multiple message IDs separated by space.
+* The respective message or messages are deleted one by one.
+* Note that these messages are permanently deleted and will not be visible in to the JWT context user.
+
 
 ## `Get current auto reply settings (view current auto reply settings)` - Menu option8
 
+
 ## `Schedule auto reply [e.g OOO]` - Menu option9
+
 
 ## `Get email attachment(s)` - Menu option10
 
+
 ## `Delete email attachment(s) (Permanently Deleted)` - Menu option11
+
 
 ## `Get folder collection (Get Info on all the Folders in mail client)` - Menu option12
 * To be implemented in future updates
