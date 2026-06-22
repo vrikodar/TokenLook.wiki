@@ -185,7 +185,20 @@ This directory inside the main repository contains source code files and configu
 </p>
 
 ## `Get email attachment(s)` - Menu option10
+* This menu option allows the user to download attachments for single or multiple emails
+* The program will prompt the operator to input email message ID(s), for multiple the IDs multiple values can be input. separated by space.
+* Each message will be processed one by one.
+* Looping through each message the tool will first scan available attachments in that message, and display the attachment name and its unique ID.
+* The tool will then prompt the user to input the ID of attachment to download, for multiple attachments, multiple attachment IDs can be input separated by space.
+* In example run below, from an email message a `sample.pdf` attachment is downloaded.
+* Note that on disk these attachments are saved to the local data directory specific to the current JWT user context.
+* In current case a unique directory specific to the current JWT user context is created inside `local_data`, emails extracted in JSON or HTML including attachments are saved to this directory
+* **In case an attachment with same name is downloaded more than once, it gets overwritten** (**IMPORTANT THING TO KEEP IN MIND**)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/saved_to_disk_attachment.png" alt="auto reply">
+</p>
+ 
 
 ## `Delete email attachment(s) (Permanently Deleted)` - Menu option11
 
