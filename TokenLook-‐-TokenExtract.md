@@ -18,6 +18,7 @@
    * JWT tokens can be extracted from the TXT file by searching for a pattern `eyJ0`
 
 ### Verifying Extracted tokens 
+* From the extracted JWT tokens, we are looking for a JWT token which on [decoding](https://jwt.ms/) has the "aud" value set to `https://outlook.office.com` or `https://outlook.office365.com` 
 
 
 ### Example run
