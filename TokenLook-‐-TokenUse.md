@@ -153,7 +153,7 @@ This directory inside the main repository contains source code files and configu
 * This option allows the operator to delete mail messages from the JWT users global Mail-box
 * Once selected, the tool will prompt the operator to input single or multiple message IDs separated by space.
 * The respective message or messages are deleted one by one.
-* Note that these messages are permanently deleted and will not be visible in to the JWT context user.
+* Note that these messages are permanently deleted and will no longer be present in the JWT context user's Mail-box.
 
 
 ## `Get current auto reply settings (view current auto reply settings)` - Menu option8
