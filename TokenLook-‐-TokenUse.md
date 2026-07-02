@@ -211,20 +211,5 @@ This directory inside the main repository contains source code files and configu
 </p>
 
 
-## `Get folder collection (Get Info on all the Folders in mail client)` - Menu option12
-* To be implemented in future updates
-
-## `Create new folder` - Menu option13
-* To be implemented in future updates
-
-## `Update folder` - Menu option14
-* To be implemented in future updates
-
-## `Delete folder` - Menu option15
-* To be implemented in future updates
-
-## `Move or Copy folder` - Menu option16
-* To be implemented in future updates
-
-# The Key-Search menu
+# The Keyword Search menu
 * To be implemented in future updates 
