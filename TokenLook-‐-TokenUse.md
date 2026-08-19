@@ -212,4 +212,17 @@ This directory inside the main repository contains source code files and configu
 
 
 # The Keyword Search menu
-* To be implemented in future updates 
+* The keyword search menu is a built in feature which allows searching through extracted emails for specific content.
+* For example "Searching for keywords "password", "username" etc inside the the email contents. The keyword search menu can be used exactly for this purpose
+* The keyword search menu has 3 simple options
+    1. Search for keywords from config: will simply search each individual keyword mentioned in the "tokenlook_config.json" inside the "keyword_search" list
+    2. Add additional keywords in search and perform the search: This option allows the operator to specify additional keywords to search, note that this option does not make changes to config file but will search for existing keywords in config along side the new user specified keywords
+    3. clear console: clears the console screen   
+
+## Keyword Search menu (`Basic view`)
+![Keyword Search Menu - Basic Main view](https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/keyword_search_menu_first.png)
+
+## Keyword Search: `Option 2 - Add additional keywords`
+* Selecting this option allows the operator to specify additional keywords to search for
+* The additional keywords to search can be put in input separated by space (if adding multiple). 
+![](Keyword Search Menu Option 2)(https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/keyword_search_menu_option2.png)
