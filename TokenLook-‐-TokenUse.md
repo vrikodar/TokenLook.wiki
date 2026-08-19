@@ -224,5 +224,6 @@ This directory inside the main repository contains source code files and configu
 
 ## Keyword Search: `Option 2 - Add additional keywords`
 * Selecting this option allows the operator to specify additional keywords to search for
-* The additional keywords to search can be put in input separated by space (if adding multiple). 
-![](Keyword Search Menu Option 2)(https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/keyword_search_menu_option2.png)
+* The additional keywords to search can be put in input separated by space (if adding multiple).
+ 
+![Keyword Search Menu Option 2](https://raw.githubusercontent.com/vrikodar/TokenLook/refs/heads/main/Images/keyword_search_menu_option2.png)
